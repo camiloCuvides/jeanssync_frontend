@@ -5,4 +5,4 @@
    En el servidor este archivo se reescribe solo con la variable de entorno API_URL
    (ver docker/40-api-url.sh). Vacío = la API está en el mismo sitio (XAMPP).
    ================================================================== */
-window.JEANSSYNC_API_URL = '';
+window.JEANSSYNC_API_URL = 'https://jeanssync-backend-dd1b85.kyracloud.com/';
